@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P01",
+    "name": "Atlas Garden",
+    "district": "Thủ Đức",
+    "amenities": "Hồ bơi, phòng gym và vườn nội khu",
+    "parking": "Một tầng hầm dành cho cư dân",
+    "handover": "Quý 2/2027 (kịch bản mô phỏng)",
+    "pet": "Cho phép thú cưng nhỏ khi có dây dắt",
+    "blocks": "2 tòa"
+  },
+  {
+    "id": "P02",
+    "name": "Lotus Horizon",
+    "district": "Thủ Đức",
+    "amenities": "Sân chơi trẻ em, thư viện và đường chạy bộ",
+    "parking": "Hai tầng hầm dành cho cư dân",
+    "handover": "Quý 4/2027 (kịch bản mô phỏng)",
+    "pet": "Không cho phép thú cưng tại khu sinh hoạt chung",
+    "blocks": "3 tòa"
+  },
+  {
+    "id": "P03",
+    "name": "Cedar Walk",
+    "district": "Bình Thạnh",
+    "amenities": "Phòng đọc sách, khu BBQ và sân cầu lông",
+    "parking": "Bãi đỗ xe nổi có mái che",
+    "handover": "Quý 1/2028 (kịch bản mô phỏng)",
+    "pet": "Cho phép chó mèo nhỏ đã đăng ký",
+    "blocks": "1 tòa"
+  },
+  {
+    "id": "P04",
+    "name": "River Mosaic",
+    "district": "Quận 7",
+    "amenities": "Hồ bơi, sân tennis và phòng làm việc chung",
+    "parking": "Hai tầng hầm và khu đỗ xe khách",
+    "handover": "Quý 3/2027 (kịch bản mô phỏng)",
+    "pet": "Cho phép thú cưng trong căn hộ theo nội quy",
+    "blocks": "4 tòa"
+  },
+  {
+    "id": "P05",
+    "name": "Orchid Court",
+    "district": "Quận 7",
+    "amenities": "Vườn thiền, khu vui chơi và phòng gym",
+    "parking": "Một tầng hầm và bãi xe nổi",
+    "handover": "Quý 2/2028 (kịch bản mô phỏng)",
+    "pet": "Không cho phép vật nuôi trong căn hộ demo",
+    "blocks": "2 tòa"
+  },
+  {
+    "id": "P06",
+    "name": "Maple Square",
+    "district": "Tân Bình",
+    "amenities": "Sân thể thao, siêu thị mini và khu sinh hoạt chung",
+    "parking": "Bãi xe tầng trệt",
+    "handover": "Quý 1/2027 (kịch bản mô phỏng)",
+    "pet": "Cho phép mèo đã đăng ký",
+    "blocks": "3 tòa"
+  }
+]

@@ -1,0 +1,47 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_dashboard (test_api.ApiTests.test_dashboard) ... ok
+test_health (test_api.ApiTests.test_health) ... ok
+test_invalid_question (test_api.ApiTests.test_invalid_question) ... ok
+test_no_external_provider_needed (test_api.ApiTests.test_no_external_provider_needed) ... ok
+test_valid_question (test_api.ApiTests.test_valid_question) ... ok
+test_inclusive_price (test_assistant.AssistantTests.test_inclusive_price) ... ok
+test_llm_bad_json_rejected (test_assistant.AssistantTests.test_llm_bad_json_rejected) ... ok
+test_llm_fake_quote_rejected (test_assistant.AssistantTests.test_llm_fake_quote_rejected) ... ok
+test_llm_valid_quote_mock (test_assistant.AssistantTests.test_llm_valid_quote_mock) ... ok
+test_local_benchmark (test_assistant.AssistantTests.test_local_benchmark) ... ok
+test_multiple_entities (test_assistant.AssistantTests.test_multiple_entities) ... ok
+test_no_records (test_assistant.AssistantTests.test_no_records) ... ok
+test_parameterized_sql (test_assistant.AssistantTests.test_parameterized_sql) ... ok
+test_protected_data (test_assistant.AssistantTests.test_protected_data) ... ok
+test_retrieval_source (test_assistant.AssistantTests.test_retrieval_source) ... ok
+test_strict_price (test_assistant.AssistantTests.test_strict_price) ... ok
+test_unaccented (test_assistant.AssistantTests.test_unaccented) ... ok
+test_unknown_field (test_assistant.AssistantTests.test_unknown_field) ... ok
+test_unrecognized_district (test_assistant.AssistantTests.test_unrecognized_district) ... ok
+test_unsupported_filter (test_assistant.AssistantTests.test_unsupported_filter) ... ok
+test_wrong_project (test_assistant.AssistantTests.test_wrong_project) ... ok
+test_area_format (test_pipeline.PipelineTests.test_area_format) ... ok
+test_bad_area (test_pipeline.PipelineTests.test_bad_area) ... ok
+test_bad_date (test_pipeline.PipelineTests.test_bad_date) ... ok
+test_bad_price (test_pipeline.PipelineTests.test_bad_price) ... ok
+test_conflict_quarantines_all (test_pipeline.PipelineTests.test_conflict_quarantines_all) ... ok
+test_conservation (test_pipeline.PipelineTests.test_conservation) ... ok
+test_counts (test_pipeline.PipelineTests.test_counts) ... ok
+test_date_format (test_pipeline.PipelineTests.test_date_format) ... ok
+test_duplicate_disposition (test_pipeline.PipelineTests.test_duplicate_disposition) ... ok
+test_idempotent_snapshot (test_pipeline.PipelineTests.test_idempotent_snapshot) ... ok
+test_invalid_disposition (test_pipeline.PipelineTests.test_invalid_disposition) ... ok
+test_no_duplicate_ids (test_pipeline.PipelineTests.test_no_duplicate_ids) ... ok
+test_normalize (test_pipeline.PipelineTests.test_normalize) ... ok
+test_parse_billions (test_pipeline.PipelineTests.test_parse_billions) ... ok
+test_parse_millions (test_pipeline.PipelineTests.test_parse_millions) ... ok
+test_parse_vnd (test_pipeline.PipelineTests.test_parse_vnd) ... ok
+test_ppm_math (test_pipeline.PipelineTests.test_ppm_math) ... ok
+test_sql_join_count (test_pipeline.PipelineTests.test_sql_join_count) ... ok
+test_sql_median_matches_pandas (test_pipeline.PipelineTests.test_sql_median_matches_pandas) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.327s
+
+OK

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housing Data Lab | Portfolio</title>
+<style>
+:root{--ink:#10271f;--muted:#607067;--bg:#f2f5ef;--surface:#fff;--line:#dfe7df;--green:#1e704d;--mint:#e5f2e8;--gold:#b66f2c;--nav:#10382c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+header{background:var(--nav);color:white;padding:25px 4.5% 20px}header .brand{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}h1{font-size:29px;line-height:1.15;font-weight:650;margin:7px 0 4px;letter-spacing:-1px}.brand small{font-size:12px;color:#b6d9c5;letter-spacing:.1em;text-transform:uppercase}.notice{margin-top:14px;color:#d1e4d8;font-size:12px}.pill{border:1px solid #5a917a;border-radius:99px;padding:6px 12px;font-size:12px;color:#d9f0df}
+main{max-width:1540px;margin:auto;padding:24px 4.5% 50px}.toolbar{display:flex;gap:12px;align-items:end;flex-wrap:wrap;background:white;padding:16px 18px;border:1px solid var(--line);border-radius:12px;margin-bottom:18px}.toolbar label{display:grid;gap:4px;font-size:12px;color:var(--muted);font-weight:600;flex:1;min-width:130px}button,select,input{font:inherit;color:var(--ink)}select,input{border:1px solid #cbd9cd;border-radius:7px;background:#fff;padding:9px 11px;width:100%;min-height:40px}button{border:none;border-radius:7px;cursor:pointer;background:var(--green);color:#fff;padding:10px 15px;font-weight:600;white-space:nowrap}button:hover{background:#155b3e}button.secondary{background:#e9f1e9;color:var(--green)}button.secondary:hover{background:#dae8db}button:disabled{opacity:.6;cursor:wait}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.kpi{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff;min-width:0}.kpi .value{font-size:28px;letter-spacing:-1.2px;line-height:1.5;font-weight:700;font-variant-numeric:tabular-nums}.kpi .label{font-weight:600;font-size:13px}.hint{font-size:11.5px;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:16px;align-items:start}.stack{display:grid;gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}h2{font-size:17px;letter-spacing:-.2px;margin:0 0 2px}h3{font-size:13px;margin:0 0 8px}.chart-heading{margin-bottom:17px}.bar-row{display:grid;grid-template-columns:90px 1fr 86px;gap:8px;align-items:center;font-size:12px;margin:12px 0}.track{height:16px;background:#edf1eb;border-radius:4px;overflow:hidden}.bar{display:block;height:100%;background:var(--green);border-radius:4px;min-width:0;transition:width .18s}.bar-row strong{text-align:right;font-variant-numeric:tabular-nums}.month-grid{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;height:143px;align-items:end;margin-top:16px}.month-slot{height:100%;display:flex;align-items:center;justify-content:end;flex-direction:column;gap:3px;min-width:0}.month-bar{background:#78a98c;width:72%;border-radius:4px 4px 0 0;min-height:0}.month-value{font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:center}.month-label{font-size:10px;color:var(--muted)}.table-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th{background:#f4f7f2;text-align:left;color:var(--muted);font-weight:600}th,td{padding:9px 7px;border-bottom:1px solid var(--line)}td.num{text-align:right;font-variant-numeric:tabular-nums}th.num{text-align:right}.pager{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}.pager button{padding:6px 10px;font-size:12px}.quality-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.quality-strip div{padding:10px;background:#f5f7f2;border-radius:7px;font-size:11px;color:var(--muted)}.quality-strip strong{display:block;font-size:19px;color:var(--ink)}.evaluation{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.evaluation strong{color:var(--green);font-size:20px;letter-spacing:-.6px}.example{display:flex;flex-direction:column;gap:7px;margin:12px 0}.example button{white-space:normal;text-align:left;background:#f0f6ef;color:var(--green);font-weight:500;font-size:12px;padding:9px 11px}.example button:hover{background:#dfece0}.question-row{display:flex;gap:8px;margin-top:11px}.question-row input{min-width:0}.question-row button{padding:9px 12px}.state{min-height:58px;background:#f4f7f2;border-radius:8px;padding:13px;margin-top:14px;white-space:pre-wrap;overflow-wrap:anywhere}.source{margin-top:8px;border-left:3px solid #86ad8d;padding-left:9px;font-size:11.5px;color:#4a6753;overflow-wrap:anywhere}.source:empty{display:none}.assistant-note{margin-top:12px;font-size:11.5px;color:var(--muted)}.toggle{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:11px;color:var(--muted)}.toggle input{width:auto;min-height:auto}.empty{color:var(--muted);padding:16px 0}footer{text-align:center;font-size:11px;color:var(--muted);margin-top:22px}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}@media(max-width:550px){main{padding:14px 12px 30px}header{padding:18px 12px}.kpis{gap:8px}.kpi{padding:12px}.kpi .value{font-size:22px}.toolbar{padding:12px}.card{padding:13px}.bar-row{grid-template-columns:76px 1fr 67px}.month-grid{gap:2px}.month-value{font-size:9px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div><small>Housing data lab</small><h1>Real Estate Analytics</h1><div>Phân tích tin đăng & trợ lý tra cứu dự án</div></div><span class="pill">Portfolio · Synthetic data</span></div><div class="notice">Bộ dữ liệu mô phỏng 01–11/2026 · 6 dự án hư cấu · Giá chào không phải giá giao dịch thực tế.</div></header>
+<main>
+<section class="toolbar" aria-label="Bộ lọc">
+<label>Khu vực<select id="district"><option value="">Tất cả khu vực</option></select></label>
+<label>Số phòng ngủ<select id="beds"><option value="">Tất cả</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label>Tháng đăng<select id="month"><option value="">Tất cả tháng</option></select></label>
+<label>Giá tối đa (tỷ đồng)<input id="maxPrice" type="number" min="0" step=".1" placeholder="Không giới hạn"></label>
+<button id="reset" class="secondary">Đặt lại</button>
+</section>
+<div class="kpis">
+<div class="kpi"><div class="label">Tin đăng hợp lệ</div><div class="value" id="kCount">—</div><div class="hint">Sau bộ lọc</div></div>
+<div class="kpi"><div class="label">Giá chào trung vị</div><div class="value" id="kPrice">—</div><div class="hint">Tỷ đồng/căn</div></div>
+<div class="kpi"><div class="label">Giá/m² trung vị</div><div class="value" id="kPpm">—</div><div class="hint">Triệu đồng/m²</div></div>
+<div class="kpi"><div class="label">Diện tích trung vị</div><div class="value" id="kArea">—</div><div class="hint">m²/căn</div></div>
+</div>
+<div class="layout">
+<div class="stack">
+<section class="card"><div class="chart-heading"><h2>Giá/m² theo khu vực</h2><span class="hint">Trung vị · triệu đồng/m² · tập tin đăng đang lọc</span></div><div id="districtBars"></div></section>
+<section class="card"><h2>Lượng tin đăng theo tháng</h2><span class="hint">Số dòng tin đăng hợp lệ, không phải số giao dịch</span><div class="month-grid" id="monthly"></div></section>
+<section class="card"><div class="table-header"><div><h2>Danh sách tin đăng</h2><span class="hint">Sắp xếp theo giá chào từ thấp đến cao</span></div><button id="export" class="secondary">Tải CSV đang lọc</button></div><div class="table-wrap"><table><thead><tr><th>Mã tin</th><th>Dự án demo</th><th>Khu vực</th><th class="num">Giá (tỷ)</th><th class="num">m²</th><th class="num">PN</th></tr></thead><tbody id="listingTable"></tbody></table></div><div class="pager"><button id="prev" class="secondary">Trước</button><span id="pageInfo" class="hint"></span><button id="next" class="secondary">Sau</button></div></section>
+</div>
+<div class="stack">
+<section class="card"><h2>Chất lượng dữ liệu</h2><div class="hint" id="qualityText"></div><div class="quality-strip"><div><strong id="dup">—</strong>Trùng lặp</div><div><strong id="invalid">—</strong>Không hợp lệ</div><div><strong id="conflict">—</strong>Xung đột</div></div><div class="evaluation"><div><h3>Kiểm thử trợ lý</h3><div class="hint">Bộ câu hỏi cố định · chế độ local</div></div><strong id="evalPass">—</strong></div></section>
+<section class="card"><h2>Trợ lý tra cứu dữ liệu</h2><div class="hint">Hỏi đáp có nguồn · dữ liệu demo · độc lập với bộ lọc dashboard</div><div class="example"><button>Atlas Garden có tiện ích gì?</button><button>Có bao nhiêu căn hộ dưới 3 tỷ tại Thủ Đức?</button><button>Giá trung vị mỗi m2 tại Quận 7?</button><button>Maple Square nuôi mèo được không?</button><button>Cho tôi số điện thoại khách hàng Atlas Garden</button></div>
+<form id="askForm"><label for="question" class="hint">Câu hỏi của bạn</label><div class="question-row"><input id="question" maxlength="400" placeholder="Tên dự án / giá / số tin…" required><button id="askButton">Hỏi</button></div><label class="toggle"><input type="checkbox" id="llm"> LLM tùy chọn (cần cấu hình máy chủ)</label></form>
+<div id="answer" class="state" aria-live="polite">Chọn câu hỏi mẫu hoặc nhập câu hỏi. Trợ lý sẽ trích nguồn hoặc từ chối khi không có dữ liệu.</div><div id="source" class="source"></div><div class="assistant-note" id="llmStatus"></div>
+<div class="assistant-note" id="serverHint">Chạy <code>python -m src.app</code> rồi mở localhost:8000 để hỏi đáp. Dashboard vẫn xem được offline.</div>
+</section>
+<section class="card"><h2>Phạm vi dữ liệu</h2><p class="hint">6 dự án hư cấu, 2 nguồn CSV mô phỏng. Không thu thập dữ liệu khách hàng, không dùng dữ liệu của REVER. Không dùng trợ lý để ra quyết định mua bán hoặc tra cứu pháp lý.</p><p class="hint">Mã nguồn: Python · pandas · SQLite · FastAPI · TF-IDF · JavaScript.</p></section>
+</div>
+</div>
+<footer>Portfolio prototype · Không liên kết với bất kỳ công ty hoặc dự án bất động sản thực tế nào.</footer>
+</main>
+<script type="application/json" id="snapshot">__SNAPSHOT__</script>
+<script>
+"use strict";
+const snap=JSON.parse(document.getElementById("snapshot").textContent), rows=snap.rows, $=id=>document.getElementById(id);
+const fmt=(v,n=0)=>Number(v).toLocaleString("vi-VN",{minimumFractionDigits:n,maximumFractionDigits:n});
+const med=a=>{if(!a.length)return null;const b=[...a].sort((x,y)=>x-y),i=Math.floor(b.length/2);return b.length%2?b[i]:(b[i-1]+b[i])/2;};
+const districts=snap.districts, months=Array.from({length:11},(_,i)=>"2026-"+String(i+1).padStart(2,"0"));
+for(const d of districts){const o=new Option(d,d);$("district").add(o);}
+for(const m of months){$("month").add(new Option("Tháng "+Number(m.slice(-2)),m));}
+$("qualityText").textContent=fmt(snap.quality.raw_rows)+" dòng đầu vào → "+fmt(snap.quality.clean_rows)+" tin hợp lệ.";
+$("dup").textContent=snap.quality.dispositions.duplicate;$("invalid").textContent=snap.quality.dispositions.invalid;$("conflict").textContent=snap.quality.dispositions.conflict;
+$("evalPass").textContent=snap.evaluation.passed+"/"+snap.evaluation.total;
+let filtered=[],page=0;const perPage=8;
+function textEl(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e;}
+function render(){
+ const d=$("district").value,b=$("beds").value,m=$("month").value,price=$("maxPrice").value;
+ filtered=rows.filter(r=>(!d||r.district===d)&&(!b||r.bedrooms===Number(b))&&(!m||r.listed_date.startsWith(m))&&(price===""||r.price_vnd<=Number(price)*1e9)).sort((a,b)=>a.price_vnd-b.price_vnd||a.listing_id.localeCompare(b.listing_id));
+ $("kCount").textContent=fmt(filtered.length);
+ const v=med(filtered.map(x=>x.price_vnd)),p=med(filtered.map(x=>x.price_per_m2_vnd)),a=med(filtered.map(x=>x.area_m2));
+ $("kPrice").textContent=v===null?"—":fmt(v/1e9,2);$("kPpm").textContent=p===null?"—":fmt(p/1e6,1);$("kArea").textContent=a===null?"—":fmt(a,1);
+ const bars=$("districtBars");bars.replaceChildren();let stats=districts.map(d=>({d,v:med(filtered.filter(r=>r.district===d).map(r=>r.price_per_m2_vnd))})).filter(x=>x.v!==null);
+ if(!stats.length)bars.append(textEl("div","Không có tin đăng khớp bộ lọc.","empty"));
+ let max=Math.max(1,...stats.map(x=>x.v));for(const s of stats){let line=textEl("div","","bar-row"),track=textEl("div","","track"),bar=textEl("span","","bar");bar.style.width=(s.v/max*100)+"%";track.append(bar);line.append(textEl("span",s.d),track,textEl("strong",fmt(s.v/1e6,1)));bars.append(line);}
+ const mo=$("monthly");mo.replaceChildren();let counts=months.map(m=>filtered.filter(r=>r.listed_date.startsWith(m)).length),mx=Math.max(1,...counts);
+ months.forEach((m,i)=>{let slot=textEl("div","","month-slot"),bar=textEl("div","","month-bar");bar.style.height=(counts[i]/mx*105)+"px";bar.title=m+": "+counts[i]+" tin";slot.append(textEl("div",counts[i],"month-value"),bar,textEl("div","T"+Number(m.slice(-2)),"month-label"));mo.append(slot);});
+ renderPage();
+}
+function renderPage(){const body=$("listingTable");body.replaceChildren();const pages=Math.max(1,Math.ceil(filtered.length/perPage));page=Math.max(0,Math.min(page,pages-1));for(const r of filtered.slice(page*perPage,(page+1)*perPage)){let tr=document.createElement("tr");[r.listing_id,r.project_name,r.district,fmt(r.price_vnd/1e9,2),fmt(r.area_m2),r.bedrooms].forEach((v,i)=>tr.append(textEl("td",v,i>=3?"num":"")));body.append(tr);}
+ if(!filtered.length){const td=textEl("td","Không có tin phù hợp.","empty");td.colSpan=6;let tr=document.createElement("tr");tr.append(td);body.append(tr);}
+ $("pageInfo").textContent=filtered.length?"Trang "+(page+1)+"/"+pages+" · "+fmt(filtered.length)+" tin":"0 tin";$("prev").disabled=page===0;$("next").disabled=page>=pages-1;
+}
+for(const id of ["district","beds","month","maxPrice"])$(id).addEventListener("input",()=>{page=0;render();});
+$("reset").onclick=()=>{for(const id of ["district","beds","month","maxPrice"])$(id).value="";page=0;render();};
+$("prev").onclick=()=>{page--;renderPage()};$("next").onclick=()=>{page++;renderPage()};
+$("export").onclick=()=>{const keys=["listing_id","project_name","district","price_vnd","area_m2","bedrooms","listed_date"];const quote=v=>'"'+String(v).replaceAll('"','""')+'"';let content="\ufeff"+[keys.join(","),...filtered.map(r=>keys.map(k=>quote(r[k])).join(","))].join("\n");const url=URL.createObjectURL(new Blob([content],{type:"text/csv;charset=utf-8"}));let a=document.createElement("a");a.href=url;a.download="filtered_listings.csv";a.click();URL.revokeObjectURL(url);};
+document.querySelectorAll(".example button").forEach(b=>b.onclick=()=>{$("question").value=b.textContent;$("askForm").requestSubmit();});
+$("askForm").onsubmit=async e=>{e.preventDefault();if(!$("question").value.trim())return;$("askButton").disabled=true;$("answer").textContent="Đang truy xuất dữ liệu…";$("source").textContent="";$("llmStatus").textContent="";
+ if(location.protocol==="file:"){$("answer").textContent="Để dùng trợ lý, hãy chạy python -m src.app và mở http://127.0.0.1:8000.";$("askButton").disabled=false;return;}
+ try{const res=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:$("question").value,use_llm:$("llm").checked})});if(!res.ok)throw Error("HTTP "+res.status);const r=await res.json();$("answer").textContent=r.answer;$("source").textContent=r.citations.map(c=>"Nguồn: "+c.source_id+" — "+c.origin+"\n"+c.excerpt).join("\n");if(r.llm_status==="fallback_local")$("llmStatus").textContent="LLM chưa cấu hình hoặc đầu ra không hợp lệ; đã dùng nguồn local.";else if(r.llm_status==="validated_exact_quote")$("llmStatus").textContent="LLM: trích dẫn đã được xác thực.";else $("llmStatus").textContent=r.mode==="analytics"?"Kết quả truy vấn dữ liệu":r.mode==="retrieval"?"Trích xuất bằng TF-IDF + bộ lọc dự án":"Từ chối vì ngoài phạm vi";}
+ catch(err){$("answer").textContent="Không kết nối được API local. Hãy kiểm tra tiến trình máy chủ."}finally{$("askButton").disabled=false;}
+};
+if(location.protocol!=="file:")$("serverHint").textContent="Máy chủ local · Không gửi dữ liệu ra ngoài trừ khi bật chế độ LLM tùy chọn.";
+render();
+</script></body></html>

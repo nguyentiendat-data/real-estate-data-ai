@@ -1,0 +1,44 @@
+{
+  "quality": {
+    "raw_rows": 1248,
+    "clean_rows": 1194,
+    "excluded_rows": 54,
+    "dispositions": {
+      "duplicate": 30,
+      "conflict": 12,
+      "invalid": 12
+    },
+    "conflict_ids": 6,
+    "district_count": 4,
+    "project_count": 6,
+    "median_price_vnd": 4270000000.0,
+    "median_ppm_vnd": 58870673.95264117,
+    "raw_sources": {
+      "feed_a": 624,
+      "feed_b": 624
+    }
+  },
+  "evaluation": {
+    "total": 46,
+    "passed": 46,
+    "by_kind": {
+      "retrieval": {
+        "passed": 24,
+        "total": 24
+      },
+      "analytics": {
+        "passed": 10,
+        "total": 10
+      },
+      "abstention": {
+        "passed": 12,
+        "total": 12
+      }
+    },
+    "retrieval_recall_at_3_baseline": 1.0,
+    "retrieval_top1_baseline": 1.0,
+    "retrieval_recall_at_3_scoped": 1.0,
+    "evaluated_mode": "local extractive retrieval + SQL; no external LLM"
+  },
+  "dashboard": "dashboard/index.html"
+}

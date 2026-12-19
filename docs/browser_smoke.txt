@@ -1,0 +1,3 @@
+Real-browser visual/interaction test unavailable: Chromium executable missing from environment.
+Alternative verification: Node DOM-stub dashboard checks (dashboard_js_test.txt), live HTTP smoke (http_smoke.txt), FastAPI TestClient integration tests.
+Open dashboard/index.html or run python -m src.app on your computer to visually verify the UI.

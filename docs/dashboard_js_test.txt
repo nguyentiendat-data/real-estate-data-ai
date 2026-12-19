@@ -1,0 +1,1 @@
+PASS JS DOM-stub: render, district filter, price threshold, reset, pagination, empty state, offline assistant prompt.
